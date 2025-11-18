@@ -1,0 +1,80 @@
+/* Global resets & body */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #fff; /* default light background */
+  color: #000; /* change text to visible on white background */
+  overflow-x: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #121212;
+    color: rgba(255, 255, 255, 0.87);
+  }
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  text-decoration: none;
+  color: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+
+/* Headings */
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* Root container */
+#root {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* removes bottom gap */
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem 5%;
+  box-sizing: border-box; /* ensure padding included in width */
+}
+
+/* Optional: sections take full height */
+section {
+  width: 100%;
+  flex: 1;
+}
+
+/* Full-width images */
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
